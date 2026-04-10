@@ -1,1 +1,2 @@
-# Emisi-n-de-acciones-preferidas
+# Emisión-de-acciones-preferidas
+El financiamiento por emisión de acciones preferidas constituye una forma híbrida atento a su calificación como variación de patrimonio neto o deuda. Desde el punto de vista estrictamente legal, no cabe como es de suponer, ninguna duda al respecto, pues la acción, independientemente de sus especiales características es parte constitutiva del capital social y si bien las acciones pueden asimismo diferenciarse entre sí, al conferir o no derechos especiales, en algunos casos de naturaleza sumamente peculiar la principal diferenciación se encuentra entre las denominadas comunes u ordinarias y privilegiadas o preferidas. 
